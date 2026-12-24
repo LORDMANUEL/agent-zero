@@ -1,3 +1,14 @@
+<!-- LORDMANUEL_FORK_NOTICE_V1 -->
+> [!NOTE]
+> **FORK DE TERCEROS · LABORATORIO LORDMANUEL**  
+> Este repositorio es un fork de [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero), no un proyecto original de LORDMANUEL.  
+> **Licencia:** No identificada automáticamente. Revisar la licencia original antes de adaptar, redistribuir o publicar derivados.  
+> **Estado:** referencia en evaluación; las funciones y cambios de este fork no están certificados.  
+> **Trabajo previsto:** Evaluar agentes en contenedores aislados, límites de herramientas, registros y aprobaciones humanas; comprobar licencia antes de adaptar.  
+> Se conservan los créditos, historial y documentación del proyecto original. Los cambios propios se identificarán mediante commits y notas de versión; no se altera la licencia upstream.
+
+---
+
 <div align="center">
 
 # `Agent Zero`
